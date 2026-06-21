@@ -1,18 +1,17 @@
-# 🚀 Gaurav Gade Portfolio
+#  Gaurav Gade Portfolio
 
-Hello everyone! 👋
+Hello everyone! 
 I’m **Gaurav Gade**, a passionate Web Developer.
 This is my personal portfolio website showcasing my projects, certifications, and technical skills.
 
 ---
 
-## 🌐 Live Website
+##  Live Website
 
-👉 https://gaurav-portfolio.duckdns.org
-
+https://my-portfolio-vf2z.onrender.com/
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 * React JS
 * Tailwind CSS
@@ -26,28 +25,28 @@ This is my personal portfolio website showcasing my projects, certifications, an
 
 ---
 
-## ✨ Features
+## Features
 
-* 🔥 Modern UI with animations
-* 📁 Dynamic projects from Firebase
-* 🏆 Certificates section with preview modal
-* 🧠 Tech stack showcase
-* 📱 Fully responsive design
-* 🌐 Deployed on Render
+* Modern UI with animations
+* Dynamic projects from Firebase
+*  Certificates section with preview modal
+*  Tech stack showcase
+*  Fully responsive design
+*  Deployed on Render
 
 ---
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
-### 1️⃣ Clone the repository
+### 1️ Clone the repository
 
 ```bash
-git clone https://github.com/Gaurav-Gade-eng/portfolio.git
+git clone https://github.com/Gaurav-Gade-eng/My_portfolio.git
 ```
 
 ---
 
-### 2️⃣ Install dependencies
+###  Install dependencies
 
 ```bash
 npm install
@@ -55,7 +54,7 @@ npm install
 
 ---
 
-### 3️⃣ Run the project
+###  Run the project
 
 ```bash
 npm run dev
@@ -63,7 +62,7 @@ npm run dev
 
 ---
 
-### 4️⃣ Open in browser
+###  Open in browser
 
 ```
 http://localhost:5173
@@ -71,13 +70,13 @@ http://localhost:5173
 
 ---
 
-## 🏗 Build for Production
+##  Build for Production
 
 ```bash
 npm run build
 ```
 
-👉 Output will be generated in:
+ Output will be generated in:
 
 ```
 dist/
@@ -85,9 +84,9 @@ dist/
 
 ---
 
-## 🔥 Firebase Configuration
+##  Firebase Configuration
 
-1. Go to 👉 https://console.firebase.google.com/
+1. Go to  https://console.firebase.google.com/
 2. Create a project
 3. Enable **Firestore Database**
 4. Copy Firebase config
@@ -109,9 +108,9 @@ const firebaseConfig = {
 
 ---
 
-### 📁 Firestore Collections
+###  Firestore Collections
 
-#### 🔹 projects
+####  projects
 
 ```js
 Title
@@ -121,7 +120,7 @@ Link
 TechStack (array)
 ```
 
-#### 🔹 certificates
+####  certificates
 
 ```js
 Img
@@ -129,7 +128,7 @@ Img
 
 ---
 
-## 📌 Notes
+##  Notes
 
 * Images must be stored inside:
 
@@ -143,7 +142,7 @@ public/images/
 /images/your-image.png
 ```
 
-❌ Do NOT use:
+ Do NOT use:
 
 ```
 /public/images/...
@@ -151,14 +150,14 @@ public/images/
 
 ---
 
-## 🙌 Credits
+##  Credits
 
 Inspired by open-source portfolio designs.
 Customized and developed by **Gaurav Gade** 🚀
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you like this project, consider giving it a ⭐ on GitHub!
 
